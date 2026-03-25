@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm install react-router-dom zustand framer-motion)",
+      "Bash(npm run build)",
+      "Bash(python -m venv venv)"
+    ]
+  }
+}

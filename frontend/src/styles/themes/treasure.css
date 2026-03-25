@@ -1,0 +1,19 @@
+[data-theme="treasure"] {
+  --bg-primary: #F5DEB3;
+  --bg-secondary: #1A3A5C;
+  --bg-card: #FDFAF3;
+  --color-accent: #F4C430;
+  --color-accent-dark: #C0392B;
+  --color-success: #27AE60;
+  --color-error: #E74C3C;
+  --text-primary: #3E2000;
+  --text-light: #FFF8E7;
+  --text-accent: #8B4513;
+  --border-radius-card: 20px;
+  --border-radius-btn: 16px;
+  --shadow-card: 0 6px 20px rgba(62, 32, 0, 0.2);
+  --shadow-btn: 0 4px 0 rgba(0,0,0,0.25);
+  --font-display: 'Bubblegum Sans', cursive;
+  --font-body: 'Nunito', sans-serif;
+  --font-score: 'Fredoka One', cursive;
+}

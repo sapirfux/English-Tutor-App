@@ -1,0 +1,19 @@
+[data-theme="space"] {
+  --bg-primary: #0D0D2B;
+  --bg-secondary: #1A1A4E;
+  --bg-card: #1E1E5E;
+  --color-accent: #A855F7;
+  --color-accent-dark: #7C3AED;
+  --color-success: #10B981;
+  --color-error: #EF4444;
+  --text-primary: #E2E8F0;
+  --text-light: #FFFFFF;
+  --text-accent: #C084FC;
+  --border-radius-card: 20px;
+  --border-radius-btn: 16px;
+  --shadow-card: 0 6px 20px rgba(168, 85, 247, 0.3);
+  --shadow-btn: 0 4px 0 rgba(0,0,0,0.4);
+  --font-display: 'Bubblegum Sans', cursive;
+  --font-body: 'Nunito', sans-serif;
+  --font-score: 'Fredoka One', cursive;
+}
